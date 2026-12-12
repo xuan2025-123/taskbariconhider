@@ -1,0 +1,8 @@
+*.exe
+_*/
+*.tmp
+*.log
+*.bak
+.env
+*.pem
+*.key
